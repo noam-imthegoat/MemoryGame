@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="back.jpg" />
+    <None Remove="dolph.jpg" />
+    <None Remove="dolph.png" />
+    <None Remove="fish.jpg" />
+    <None Remove="fish.png" />
+    <None Remove="peng.png" />
+    <None Remove="screen.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="back.jpg" />
+    <Resource Include="dolph.png" />
+    <Resource Include="fish.png" />
+    <Resource Include="peng.png" />
+    <Resource Include="screen.png" />
+  </ItemGroup>
+
+</Project>
